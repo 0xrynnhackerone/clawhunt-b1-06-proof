@@ -1,0 +1,8 @@
+== ClawHunt B1-06 capability proof — run log ==
+UTC 2026-12-22 08:38:44
+node --check main.js: OK
+GET / -> 200
+GET /main.js -> 200
+GET /vendor/three.module.js -> 200
+573406 bytes written to file evidence/render.png
+-rw-rw---- 1 root root 573406 Dec 22 08:38 evidence/render.png
